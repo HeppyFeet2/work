@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 import mysql.connector
 from mysql.connector import Error
 
@@ -25,40 +25,29 @@ class DatabaseConnector:
         if self.connection and self.connection.is_connected():
             self.connection.close()
 
-if __name__ == "__main__":
-
-    a = DatabaseConnector()
-    a.connect()
-=======
-import mysql.connector
-from mysql.connector import Error
-
-class DatabaseConnector:
-    def __init__(self):
-        self.connection = None
-
-    def connect(self):
+    # В класс DatabaseConnector добавьте:
+    def execute_query(self, query, params=None):
+        """Выполняет SQL запрос и возвращает результат"""
         try:
-            self.connection = mysql.connector.connect(
-                host="localhost",
-                user="root",
-                password="admin",
-                database="ekz",
-                autocommit=True,
+            cursor = self.connection.cursor()
+            cursor.execute(query, params or ())
 
-            )
-            print('Connected')
-            return True
+            if query.strip().upper().startswith('SELECT'):
+                result = cursor.fetchall()
+                return result
+            else:
+                self.connection.commit()
+                return cursor.rowcount
+
         except Error as e:
-            print(f"Error connect {e}")
-            return False
-
-    def disconnect(self):
-        if self.connection and self.connection.is_connected():
-            self.connection.close()
+            print(f"Ошибка выполнения запроса: {e}")
+            return None
+        finally:
+            if cursor:
+                cursor.close()
 
 if __name__ == "__main__":
+
     a = DatabaseConnector()
     a.connect()
->>>>>>> 86ec8be2851bc71465700d839221d630a2f0cd9f
     a.disconnect()

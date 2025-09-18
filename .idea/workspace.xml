@@ -5,11 +5,25 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="a7e51718-8a78-4411-be63-163d40f9a9f7" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/database/Points.py" beforeDir="false" afterPath="$PROJECT_DIR$/database/Points.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/database/db_connector.py" beforeDir="false" afterPath="$PROJECT_DIR$/database/db_connector.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/database/order.py" beforeDir="false" afterPath="$PROJECT_DIR$/database/order.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/database/tovar.py" beforeDir="false" afterPath="$PROJECT_DIR$/database/tovar.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/database/user.py" beforeDir="false" afterPath="$PROJECT_DIR$/database/user.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/guest.py" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ui_compiled/auth_ui.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ui_compiled/guset.py" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/ui_files/authWindow.ui" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/ui_files/guestWindow.ui" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/windows/admin_window.py" beforeDir="false" afterPath="$PROJECT_DIR$/windows/admin_window.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/windows/auth_window.py" beforeDir="false" afterPath="$PROJECT_DIR$/windows/auth_window.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/windows/client_window.py" beforeDir="false" afterPath="$PROJECT_DIR$/windows/client_window.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/windows/guest_window.py" beforeDir="false" afterPath="$PROJECT_DIR$/windows/guest_window.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/windows/manager_window.py" beforeDir="false" afterPath="$PROJECT_DIR$/windows/manager_window.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -37,50 +51,32 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Python.Points.executor": "Run",
-    "Python.auth_window.executor": "Run",
-    "Python.connect.executor": "Run",
-    "Python.db_connector.executor": "Run",
-    "Python.main.executor": "Run",
-    "Python.order.executor": "Run",
-    "Python.tovar.executor": "Run",
-    "Python.user.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "main",
-    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Python tests.Python tests for test_system.TestDatabaseConnector.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests in db_test.py.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests in test_system.py.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests in user_test.py.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Points.executor&quot;: &quot;Run&quot;,
+    &quot;Python.auth_window.executor&quot;: &quot;Run&quot;,
+    &quot;Python.connect.executor&quot;: &quot;Run&quot;,
+    &quot;Python.db_connector.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;Python.order.executor&quot;: &quot;Run&quot;,
+    &quot;Python.tovar.executor&quot;: &quot;Run&quot;,
+    &quot;Python.user.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\User\Desktop\ekz\new_ui_compiled" />
       <recent name="C:\Users\User\Desktop\ekz\database" />
     </key>
   </component>
-  <component name="RunManager" selected="Python.auth_window">
-    <configuration name="auth_window" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="ekz" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/windows" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/windows/auth_window.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
+  <component name="RunManager" selected="Python.main">
     <configuration name="main" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="ekz" />
       <option name="ENV_FILES" value="" />
@@ -103,10 +99,73 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
+    <configuration name="Python tests for test_system.TestDatabaseConnector" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="ekz" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;test_system.TestDatabaseConnector&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Python tests in db_test.py" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="ekz" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/tests" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;$PROJECT_DIR$/tests/db_test.py&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Python tests in test_system.py" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="ekz" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;$PROJECT_DIR$/test_system.py&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Python tests in user_test.py" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="ekz" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/tests" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;$PROJECT_DIR$/tests/user_test.py&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method v="2" />
+    </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Python.auth_window" />
         <item itemvalue="Python.main" />
+        <item itemvalue="Python tests.Python tests in user_test.py" />
+        <item itemvalue="Python tests.Python tests in db_test.py" />
+        <item itemvalue="Python tests.Python tests in test_system.py" />
+        <item itemvalue="Python tests.Python tests for test_system.TestDatabaseConnector" />
       </list>
     </recent_temporary>
   </component>
